@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MovieFinder</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <span class="clap">🎬</span>
+      Movie<span>Finder</span>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1>Discover Your Next <span>Favourite Film</span></h1>
+    <p>Search any TV show or movie instantly</p>
+
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Cari sin TV atau filem…" autocomplete="off"/>
+      <button id="searchBtn">Cari</button>
+    </div>
+
+    <div class="categories">
+      <button class="chip active" data-q="">Cadangan</button>
+      <button class="chip" data-q="Batman">Batman</button>
+      <button class="chip" data-q="Spiderman">Spiderman</button>
+      <button class="chip" data-q="Avengers">Avengers</button>
+      <button class="chip" data-q="Stranger Things">Stranger Things</button>
+    </div>
+  </section>
+
+  <main>
+    <div id="resultMeta" class="result-meta" style="display:none"></div>
+
+    <div id="emptyState" class="empty-state">
+      <div class="big-icon">🎞️</div>
+      <p>Sila masukkan tajuk filem untuk memulakan carian.</p>
+    </div>
+
+    <div id="loading" class="loading">
+      <div class="spinner"></div>
+      <p>Sedang mencari…</p>
+    </div>
+
+    <div id="errorMsg" class="error-msg">
+      ⚠️ Tiada keputusan dijumpai. Cuba tajuk lain.
+    </div>
+
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
